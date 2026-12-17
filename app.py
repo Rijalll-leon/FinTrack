@@ -1,9 +1,8 @@
-import streamlit as st  # type: ignore
-import pandas as pd  # type: ignore
-import plotly.express as px  # type: ignore
+import streamlit as st  
+import pandas as pd 
+import plotly.express as px
 from datetime import date
 
-# Konfigurasi halaman
 st.set_page_config(
     page_title="FinTrack",
     page_icon="💰",
@@ -41,7 +40,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# Inisialisasi data transaksi
+# Data transaksi
 kolom = [
     "Tanggal", "Jenis", "Kategori",
     "Keterangan", "Nominal"
@@ -92,10 +91,7 @@ total_masuk = pemasukan["Nominal"].sum()
 total_keluar = pengeluaran["Nominal"].sum()
 saldo = total_masuk - total_keluar
 
-
-# ======================================
-# MENU 1: DASHBOARD
-# ======================================
+# Dashboarddddd
 
 if menu == "🏠 Dashboard":
 
@@ -213,10 +209,7 @@ if menu == "🏠 Dashboard":
             )
 
 
-# ======================================
-# MENU 2: TRANSAKSI
-# ======================================
-
+# TRANSAKSI
 elif menu == "💸 Transaksi":
 
     st.title("💸 Kelola Transaksi")
@@ -365,9 +358,7 @@ elif menu == "💸 Transaksi":
         st.info("Belum ada riwayat transaksi.")
 
 
-# ======================================
-# MENU 3: ANALISIS KEUANGAN
-# ======================================
+# ANALISIS KEUANGAN
 
 elif menu == "📊 Analisis Keuangan":
 
@@ -514,9 +505,7 @@ elif menu == "📊 Analisis Keuangan":
         )
 
 
-# ======================================
-# MENU 4: ANGGARAN
-# ======================================
+# ANGGARAN
 
 elif menu == "🎯 Anggaran":
 
@@ -583,9 +572,7 @@ elif menu == "🎯 Anggaran":
         )
 
 
-# ======================================
-# MENU 5: KELOLA DATA
-# ======================================
+# KELOLA DATA
 
 elif menu == "📁 Kelola Data":
 
