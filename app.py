@@ -1,6 +1,6 @@
-import streamlit as st
-import pandas as pd
-import plotly.express as px
+import streamlit as st  # type: ignore
+import pandas as pd  # type: ignore
+import plotly.express as px  # type: ignore
 from datetime import date
 
 # Konfigurasi halaman
@@ -71,13 +71,7 @@ menu = st.sidebar.radio(
         "📊 Analisis Keuangan",
         "🎯 Anggaran",
         "📁 Kelola Data",
-        "ℹ️ Tentang Kami"
     ]
-)
-
-st.sidebar.divider()
-st.sidebar.info(
-    "Track Your Money, Build Your Future."
 )
 
 # Pengolahan data
@@ -714,59 +708,3 @@ elif menu == "📁 Kelola Data":
         )
 
         st.rerun()
-
-
-# ======================================
-# MENU 6: TENTANG KAMI
-# ======================================
-
-elif menu == "ℹ️ Tentang Kami":
-
-    st.title("ℹ️ Tentang FinTrack")
-
-    st.write("""
-    FinTrack merupakan aplikasi berbasis web
-    yang dirancang untuk membantu mahasiswa
-    dalam mencatat, mengelola, dan menganalisis
-    keuangan pribadi.
-
-    Aplikasi ini mengolah data pemasukan dan
-    pengeluaran menjadi informasi yang dapat
-    digunakan untuk mengevaluasi kondisi
-    keuangan dan mengatur anggaran.
-    """)
-
-    st.subheader("Teknologi yang Digunakan")
-
-    st.write("""
-    - Python
-    - Streamlit
-    - Pandas
-    - Plotly
-    - GitHub
-    - Streamlit Community Cloud
-    """)
-
-    st.subheader("Anggota Kelompok")
-
-    st.write("""
-    1. Nama Anggota 1 - NIM
-    2. Nama Anggota 2 - NIM
-    3. Nama Anggota 3 - NIM
-    """)
-
-    st.write("""
-    Program Studi Sains Data
-
-    Fakultas Sains dan Teknologi
-
-    UIN Raden Mas Said Surakarta
-    """)
-
-# Footer
-st.divider()
-
-st.caption(
-    "© 2026 FinTrack | "
-    "Praktikum Pemrograman Web | Sains Data"
-)
